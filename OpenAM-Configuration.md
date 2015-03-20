@@ -2,7 +2,7 @@
 
 Login to OpenAM (e.g. https://openam.example.com/openam) with the user 'amadmin' and the password chosen during the installation.
 
-![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/dashboard_menu.png)
+![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/openam_tabs.png)
 
 Most configuration will be done in the "Access Control" tab. A lot of additional configuration will be possible, but only the necessary steps are listed here. In the "Access Control" tab, choose the default realm to get started.
 
