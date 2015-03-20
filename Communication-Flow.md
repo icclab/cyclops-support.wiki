@@ -2,7 +2,7 @@
 
 The communication flow between the dashboard and microservices begins with the user logging into the dashboard. The user submits his credentials to the dashboard. (It is highly recommended to use SSL-protected connections to protect the user's password)
 
-[images/dashboard_udr.jpg]
+![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/dashboard_udr.jpg)
 
 In step 2, the dashboard uses the credentials to request an access token from OpenAM, which will be returned if the credentials are valid (step 3). Using this access token, the dashboard can then request data from the UDR microservice, as seen in step 4. 
 
