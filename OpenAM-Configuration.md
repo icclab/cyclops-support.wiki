@@ -2,7 +2,7 @@
 
 Login to OpenAM (e.g. https://openam.example.com/openam) with the user 'amadmin' and the password chosen during the installation.
 
-[images/openam_tabs.png]
+![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/dashboard_menu.png)
 
 Most configuration will be done in the "Access Control" tab. A lot of additional configuration will be possible, but only the necessary steps are listed here. In the "Access Control" tab, choose the default realm to get started.
 
@@ -24,7 +24,7 @@ Choose the sub-tab **OAuth 2.0/OpenID Connect Client**. Add a new agent. You can
 
 Click on the newly created Agent name to access the configuration page. In the "Scope(s)" list, add the following entries: _openid_, _profile_, _keystoneid_, _memberOf_, _isMemberOf_
 
-[images/openam_agent_scopes.png]
+![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/openam_agent_scopes.png)
 
 Save your settings at the top
 
@@ -36,4 +36,4 @@ Choose the sub-tab _Group_ and create a new group called _CyclopsAdmin_.
 
 Choose the _CyclopsAdmin_ group to change its privileges as follows:
 
-[iamges/openam_group_privileges.png]
+![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/openam_group_privileges.png)
