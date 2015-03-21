@@ -5,7 +5,8 @@ Step-by-step installation:
 1. Download the OpenAM distribution from [here](https://github.com/icclab/cyclops-support/tree/master/dashboard/installation)
 1. Download the setup script from [here](https://github.com/icclab/cyclops-support/tree/master/dashboard/installation)
 1. Copy the distribution and setup script into the same location
-1. Make sure the hosts-file contains a route to localhost, otherwise OpenAM setup will fail: `cat /etc/hosts | grep $HOSTNAME` should output a line like `127.0.0.1 localhost myhostname`
+1. Make sure the hosts-file contains a route to localhost, otherwise OpenAM setup will fail
+1. 1. `cat /etc/hosts | grep $HOSTNAME` should output a line like `127.0.0.1 localhost myhostname`
 1. Run the installation script as root: `sudo ./install.sh`
 1. Follow the script instructions
 1. Wait for the setup to complete
