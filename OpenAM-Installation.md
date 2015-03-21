@@ -2,8 +2,8 @@ To install OpenAM, an installation distribution including a setup script can be 
 
 Step-by-step installation:
 1. Download the distribution from _here_
-2. Unpack the .zip file at any desired location
-3. Run the installation script as root: `sudo ./install.sh`
-4. Follow the script instructions
-5. Wait for the setup to complete
-6. Follow the [configuration guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-Configuration) to finish setting up OpenAM
+1. Unpack the .zip file at any desired location
+1. Run the installation script as root: `sudo ./install.sh`
+1. Follow the script instructions
+1. Wait for the setup to complete
+1. Follow the [configuration guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-Configuration) to finish setting up OpenAM
