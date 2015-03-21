@@ -8,7 +8,7 @@ Step-by-step installation:
 1. Make sure the hosts-file contains a route to localhost, otherwise OpenAM setup will fail
   1. execute `cat /etc/hosts | grep $HOSTNAME`
   1. it should output a line similar to `127.0.0.1 localhost myhostname`
-  1. If it doesn't, run this command as root: `echo "127.0.0.1 installscripttest" >> /etc/hosts` 
+  1. If it doesn't, run this as root: `echo "127.0.0.1 installscripttest" >> /etc/hosts` 
 1. Run the installation script as root: `sudo ./install.sh`
 1. Follow the script instructions
 1. Wait for the setup to complete
