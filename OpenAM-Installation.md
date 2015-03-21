@@ -2,10 +2,6 @@ To install OpenAM, an installation distribution including a setup script can be 
 
 Step-by-step installation:
 
-1. df
-1. ad
-1. kk
-
 1. Download the distribution from _here_
 1. Unpack the .zip file at any desired location
 1. Run the installation script as root: `sudo ./install.sh`
