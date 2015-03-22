@@ -1,3 +1,7 @@
+## Requirements
+OpenAM relies on Cookies and therefore needs to be accessible by a domain name. An IP alone will not work.
+
+## Installation
 To install OpenAM, an installation distribution including a setup script can be downloaded (see below). Please note that the installation script is not fully automated yet. Some user input during installation is necessary. After the setup script is done, some further OpenAM configuration needs to be done by hand. In the future, the script is planned to be fully automatic.
 
 Step-by-step installation:
