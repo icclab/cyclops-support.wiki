@@ -37,3 +37,7 @@ Choose the sub-tab _Group_ and create a new group called _CyclopsAdmin_.
 Choose the _CyclopsAdmin_ group to change its privileges as follows:
 
 ![](https://github.com/icclab/cyclops-support/blob/master/dashboard/doc/images/openam_group_privileges.png)
+
+## Custom Profile Attribute
+
+Additionally to the in-OpenAM configuration, a new profile attribute needs to be added. Following the [official guide](http://docs.forgerock.org/en/openam/12.0.0/dev-guide/index/chap-custom-attr.html), an attribute called **keystoneid** needs to be added for the dashboard to store an OpenStack Keystone User ID. Note that later versions of the installation script will automate this step.
