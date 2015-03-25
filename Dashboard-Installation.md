@@ -7,8 +7,7 @@ To install OpenAM, an installation distribution including a setup script can be 
 Step-by-step installation:
 
 1. Check out this repository
-1. Download the OpenAM distribution from [here](https://github.com/icclab/cyclops-support/tree/master/dashboard/installation)
-1. Copy the distribution into the installation directory where _install.sh_ is located
+1. Switch to the installation directory: `cd path/to/repository/dashboard/installation`
 1. Make sure the hosts-file contains a route to localhost, otherwise OpenAM setup will fail
   1. execute `cat /etc/hosts | grep $HOSTNAME`
   1. it should output a line similar to `127.0.0.1 localhost myhostname`
