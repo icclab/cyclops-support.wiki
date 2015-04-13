@@ -1,5 +1,7 @@
 ## Requirements
-OpenAM relies on Cookies and therefore needs to be accessible by a domain name. An IP alone will not work.
+* OpenAM relies on Cookies and therefore needs to be accessible by a domain name. An IP alone will not work.
+* OpenAM requires the following TCP ports: **1689**, **4444**, **50389**
+* Tomcat requires the following TCP ports: **8080**, **8443**
 
 ## Installation
 To install OpenAM, an installation distribution including a setup script can be downloaded (see below). Please note that the installation script is not fully automated yet. Some user input during installation is necessary. After the setup script is done, some further OpenAM configuration needs to be done by hand. In the future, the script is planned to be fully automatic.
