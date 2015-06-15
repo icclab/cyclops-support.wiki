@@ -6,6 +6,8 @@
 ## Installation
 To install OpenAM, an installation distribution including a setup script can be downloaded (see below). Please note that the installation script is not fully automated yet. Some user input during installation is necessary. After the setup script is done, some further OpenAM configuration needs to be done by hand. In the future, the script is planned to be fully automatic.
 
+**If the installation of OpenAM or startup of Tomcat take extremely long, the problem might be that Tomcat is using /dev/random for random data. When there is not enough random data available, Tomcat will block. See [this blog post](http://www.leonli.co.uk/blog/739/tomcat-7-hangsfreezes-while-starting-in-ubuntu-14-04) for a possible workaround**
+
 Step-by-step installation:
 
 1. Check out this repository
