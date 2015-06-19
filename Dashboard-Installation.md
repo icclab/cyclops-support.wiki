@@ -11,14 +11,14 @@ To install OpenAM, an installation distribution including a setup script can be 
 
 If you do not have a fully qualified domain name (FQDN), you can still install and test OpenAM and the Dashboard by adding a domain name in your hosts-File. This domain will only be valid locally on your machine, but is enough to test the installation.
 
-## I don't have a domain for this installation
+### I don't have a domain for this installation
 
 1. Open the hosts-File in your terminal, e.g.: `sudo nano /etc/hosts`
 1. Add a domain to localhost: `echo -e "127.0.0.1 cyclops.example.com" | sudo tee -a /etc/hosts` (in this example, the domain _cyclops.example.com_ will be added)
 1. You now have a (local) domain and can continue with the following guide
 
 
-## I already have a fully qualified domain
+### I already have a fully qualified domain
 
 1. Check out this repository
 1. Switch to the installation directory: `cd path/to/repository/dashboard/installation`
