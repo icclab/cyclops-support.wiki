@@ -13,8 +13,7 @@ If you do not have a fully qualified domain name (FQDN), you can still install a
 
 ### I don't have a domain for this installation
 
-1. Open the hosts-File in your terminal, e.g.: `sudo nano /etc/hosts`
-1. Add a domain to localhost: `echo -e "127.0.0.1 cyclops.example.com" | sudo tee -a /etc/hosts` (in this example, the domain _cyclops.example.com_ will be added)
+1. Add a local domain that points to localhost: `echo -e "127.0.0.1 cyclops.example.com" | sudo tee -a /etc/hosts` (in this example, the domain _cyclops.example.com_ will be added)
 1. You now have a (local) domain and can continue with the following guide
 
 
