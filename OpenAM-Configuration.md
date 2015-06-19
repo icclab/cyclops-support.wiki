@@ -20,7 +20,7 @@ Save the changes at the top
 
 ## Agents
 
-Choose the sub-tab **OAuth 2.0/OpenID Connect Client**. Add a new agent. You can choose any desired name and password (Note: These credentials later need to be configured in the **/WEB-INF/configuration.txt** file as OAUTH_CLIENT_NAME and OAUTH_CLIENT_PASS). After saving, you will be redirected back to the Agent overview.
+Choose the sub-tab **OAuth 2.0/OpenID Connect Client**. Add a new agent. You can choose any desired name and password (Note: These credentials must match the configured values of OAUTH_CLIENT_NAME and OAUTH_CLIENT_PASS in the **/WEB-INF/configuration.txt** file). After saving, you will be redirected back to the Agent overview.
 
 Click on the newly created Agent name to access the configuration page. In the "Scope(s)" list, add the following entries: _openid_, _profile_, _keystoneid_, _memberOf_, _isMemberOf_
 
