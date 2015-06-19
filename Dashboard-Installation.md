@@ -30,6 +30,7 @@ If you do not have a fully qualified domain name (FQDN), you can still install a
   1. If it doesn't, run this as root: `echo -e "127.0.0.1 $(hostname)" | sudo tee -a /etc/hosts` 
 1. Make the installation script executable: `sudo chmod +x install.sh`
 1. Run the installation script as root: `sudo ./install.sh`
+    1. **Note**: you have to choose different passwords for the users amAdmin and UrlAccessAgent, otherwise the installation will fail
 1. Follow the script instructions
 1. Wait for the setup to complete
 1. Follow the [configuration guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-Configuration) to finish setting up OpenAM
