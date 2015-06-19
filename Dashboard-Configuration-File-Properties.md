@@ -1,5 +1,6 @@
 **OPENAM_ADMIN_GROUP_NAME**  
 The name of the OpenAM group that identifies dashboard administrators. Can be chosen freely, but must match the Group name later chosen in OpenAM (Default: CyclopsAdmin)
+
 **OPENAM_ADMIN_USER_PATTERN**  
 The pattern that is used by the dashboard to parse group members. Normally, the default configuration should be ready to use
 
@@ -18,19 +19,18 @@ All the OAUTH scopes that the dashboard needs. The default list is sufficient fo
 **OAUTH_TOKEN_URL** / **OAUTH_TOKEN_INFO_URL** / **OAUTH_USER_INFO_URL** / **OPENAM_LIST_USERS_URL** / **OPENAM_LIST_ADMINS_URL** / **OPENAM_LIST_USERINFO_URL** / **OPENAM_AUTH_URL** / **OPENAM_PROFILE_URL**  
 The URLs to OpenAM's JSON endpoints. The base domain and port of the URL needs to be adjusted for your domain.
 
-UDR_USAGE_URL==http://127.0.0.1/udr/usage/users/
-UDR_METER_URL==http://127.0.0.1/udr/meters
-RC_RATE_URL==http://127.0.0.1/rc/rate
-RC_RATE_STATUS_URL==http://127.0.0.1/rc/rate/status
-RC_CHARGE_URL==http://127.0.0.1/rc/charge
-BILLING_INVOICE_URL==http://127.0.0.1/billing/invoice
-KEYSTONE_TOKEN_URL==http://127.0.0.1/v3/auth/tokens
-KEYSTONE_METERS_URL==http://127.0.0.1.1/v2/meters
-ERROR_REPORTER_ENABLED==false
-ERROR_REPORTER_HOST==rabbitmq.example.com
-ERROR_REPORTER_PORT==5672
-ERROR_REPORTER_VIRTUAL_HOST==/
-ERROR_REPORTER_USERNAME==username
-ERROR_REPORTER_PASSWORD==password
-BILLING_PDF_PATH==/path/to/bills
-BILLING_DB_PATH==/path/to/bills
+**UDR_USAGE_URL** / **UDR_METER_URL** / **RC_RATE_URL** / **RC_RATE_STATUS_URL** / **RC_CHARGE_URL** / **BILLING_INVOICE_URL**  
+The URLs to the endpoints of the different microservices.
+
+**KEYSTONE_TOKEN_URL**  
+URL to Keystone's Token / Authentication API
+
+**KEYSTONE_METERS_URL**  
+URL to Ceilometer's metering API
+
+**ERROR_REPORTER_ENABLED** / **ERROR_REPORTER_HOST** / **ERROR_REPORTER_PORT** / **ERROR_REPORTER_VIRTUAL_HOST** / **ERROR_REPORTER_USERNAME** / **ERROR_REPORTER_PASSWORD**  
+Credentials and settings for the error reporter. The reporter connects to a RabbitMQ instance, but can be disabled if not needed (using ERROR_REPORTER_ENABLED==false)
+
+
+**BILLING_PDF_PATH** / **BILLING_DB_PATH**  
+Path where the bill PDFs and SQLite database are stored. This directory needs to be writable by the Tomcat process. Both paths can point to the same folder.
