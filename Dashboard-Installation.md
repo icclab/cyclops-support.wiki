@@ -20,6 +20,9 @@ If you do not have a fully qualified domain name (FQDN), you can still install a
 ### I already have a fully qualified domain
 
 1. Check out this repository
+1. Switch to the WEB-INF folder: `cd path/to/repository/dashboard/web/WEB-INF`
+1. Open and edit the dashboard configuration file: `sudo nano configuration.txt`
+    1. For a detailed description of the fields in the configuration file, see HERE
 1. Switch to the installation directory: `cd path/to/repository/dashboard/installation`
 1. Make sure the hosts-file contains a route to localhost, otherwise OpenAM setup will fail
   1. execute `cat /etc/hosts | grep $HOSTNAME`
