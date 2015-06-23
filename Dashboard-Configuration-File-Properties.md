@@ -5,7 +5,7 @@ The name of the OpenAM group that identifies dashboard administrators. Can be ch
 The pattern that is used by the dashboard to parse group members. Normally, the default configuration should be ready to use
 
 **KEYSTONE_CYCLOPS_USERNAME** and **KEYSTONE_CYCLOPS_PASSWORD**  
-The credentials for an OpenStack Admin User. This account needs to be set up manually before using the dashboard. The account is used to query the global meter list from ceilometer.
+The credentials for an Keystone ID (service or admin with access to all the tenants). This account needs to be set up manually before using the dashboard. The account is used to query the global meter list from OpenStack's Ceilometer service.
 
 **KEYSTONE_CYCLOPS_DOMAIN**  
 The Keystone "domain", should be set to _default_ for standard installations.
@@ -20,13 +20,13 @@ All the OAUTH scopes that the dashboard needs. The default list is sufficient fo
 The URLs to OpenAM's JSON endpoints. The base domain and port of the URL needs to be adjusted for your domain.
 
 **UDR_USAGE_URL** / **UDR_METER_URL** / **RC_RATE_URL** / **RC_RATE_STATUS_URL** / **RC_CHARGE_URL** / **BILLING_INVOICE_URL**  
-The URLs to the endpoints of the different microservices.
+The URLs to the endpoints of the different <a href="http://icclab.github.io/cyclops">cyclops</a> microservices.
 
 **KEYSTONE_TOKEN_URL**  
-URL to Keystone's Token / Authentication API
+URL to OpenStack's Keystone service
 
 **KEYSTONE_METERS_URL**  
-URL to Ceilometer's metering API
+URL to OpenStack's Ceilometer service
 
 **ERROR_REPORTER_ENABLED** / **ERROR_REPORTER_HOST** / **ERROR_REPORTER_PORT** / **ERROR_REPORTER_VIRTUAL_HOST** / **ERROR_REPORTER_USERNAME** / **ERROR_REPORTER_PASSWORD**  
 Credentials and settings for the error reporter. The reporter connects to a RabbitMQ instance, but can be disabled if not needed (using ERROR_REPORTER_ENABLED==false)
