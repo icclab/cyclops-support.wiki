@@ -33,4 +33,4 @@ Credentials and settings for the error reporter. The reporter connects to a Rabb
 
 
 **BILLING_PDF_PATH** / **BILLING_DB_PATH**  
-Path where the bill PDFs and SQLite database are stored. This directory needs to be writable by the Tomcat process. Both paths can point to the same folder.
+Path where the bill PDFs and SQLite database are stored. <u>This directory needs to exist and be writable by the Tomcat process</u>. Both paths can point to the same folder.
