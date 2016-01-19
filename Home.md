@@ -1,3 +1,5 @@
+# Cyclops Dashboard Wiki
+
 In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/Dashboard-Installation).
 
 * [Configuring OpenAM](https://github.com/icclab/cyclops-support/wiki/OpenAM-Configuration)
