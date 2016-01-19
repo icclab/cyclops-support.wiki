@@ -1,5 +1,7 @@
 # Cyclops Dashboard Wiki
-Before accessing Dashboard, make sure you've read [first time logging in](https://github.com/icclab/cyclops-support/wiki/First-time-logging-in) guide. 
+Before accessing Dashboard, make sure you've read [first time logging in](https://github.com/icclab/cyclops-support/wiki/First-time-logging-in) guide.
+
+Pre-configure your meters and rates based on your deployment via [configuration guide](https://github.com/icclab/cyclops-support/wiki/Configuring-meters-and-rates).
 
 In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-installation).
 
