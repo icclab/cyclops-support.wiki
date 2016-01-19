@@ -22,4 +22,4 @@ Lets now go back to <code>Cloud Services</code> tab to associate a user for thes
 
 Let's now configure the <code>Rates</code> for these external meters just added into cyclops. Click on the <code>Rate</code> tab under <code>RC Configuration</code>. From the <code>Rating Policy</code> selector on the top of the right panel, choose <code>Static Rating</code>. Then proceed to provide the desired rates for every external meter. DO NOT FORGET to hit <code>Save and switch to Static Rating</code> button at the end of this process.
 
-![alt text](http://icclab.github.io/cyclops/assets/images/dashboard/rates.png "Configure MCN external meters rate.")
+![alt text](http://icclab.github.io/cyclops/assets/images/dashboard/rates.png "Configure external meters rate.")
