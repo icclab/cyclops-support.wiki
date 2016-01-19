@@ -8,7 +8,7 @@ Click on the <code>Cloud Services</code> tab
 
 ![alt text](http://icclab.github.io/cyclops/assets/images/dashboard/cloud-account.png "Click on the Cloud Services tab.")
 
-Next click on the <code>OpenStack</code> button to associate a valid user account with the cyclops dashboard user. Press the green <code>Login</code> button to complete the association. In case of using CloudStack, do the same by clicking on CloudStack button.
+Next click on the <code>OpenStack</code>, or <code>CloudStack</code> button to associate a valid user account with the cyclops dashboard user. Press the green <code>Login</code> button to complete the association.
 
 ![alt text](http://icclab.github.io/cyclops/assets/images/dashboard/openstack-account.png "Use the correct OpenStack credentials to attach.")
 
