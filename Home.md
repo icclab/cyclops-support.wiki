@@ -1,4 +1,5 @@
 # Cyclops Dashboard Wiki
+Before accessing Dashboard, make sure you've read [first time logging in](https://github.com/icclab/cyclops-support/wiki/First-time-logging-in) guide. 
 
 In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-installation).
 
