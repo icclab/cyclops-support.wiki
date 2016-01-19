@@ -1,8 +1,7 @@
 # Cyclops Dashboard Wiki
 
-In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/Dashboard-Installation).
+In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-installation).
 
-* [Configuring OpenAM](https://github.com/icclab/cyclops-support/wiki/OpenAM-Configuration)
 * [Communication Flow](https://github.com/icclab/cyclops-support/wiki/Communication-Flow)
 * [Development Environment](https://github.com/icclab/cyclops-support/wiki/Setting-Up-Development-Environment)
 * [Directory Structure](https://github.com/icclab/cyclops-support/wiki/Directory-Structure)
