@@ -3,8 +3,9 @@ Before accessing Dashboard, make sure you've read [first time logging in](https:
 
 In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-support/wiki/OpenAM-installation).
 
-* [Communication Flow](https://github.com/icclab/cyclops-support/wiki/Communication-Flow)
+Other articles:
 * [Development Environment](https://github.com/icclab/cyclops-support/wiki/Setting-Up-Development-Environment)
+* [Communication Flow](https://github.com/icclab/cyclops-support/wiki/Communication-Flow)
 
 ***
 ### Components & Libraries Used
